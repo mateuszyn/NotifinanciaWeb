@@ -85,7 +85,7 @@ export default function RecommendedView({
                     onClick={() => setIsAcoesOpen(previous => !previous)}
                 >
                     <h3 id="recommended-stocks-title" className="h6 text-uppercase fw-bold text-success m-0">
-                        <i className="bi bi-briefcase-fill me-2"></i>Ações Recomendadas (Top 5)
+                        <i className="bi bi-briefcase-fill me-2"></i>Ativos para Estudo (Top 5)
                     </h3>
                     <button
                         type="button"
